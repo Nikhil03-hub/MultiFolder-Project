@@ -10,3 +10,4 @@ Week-2 lab project demonstrating Git with a local and remote repository.
 - `web/` - HTML, CSS and JavaScript
 - `images/` - image assets
 - `pom.xml` - Maven build file
+# updated by push demo
