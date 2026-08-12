@@ -11,3 +11,4 @@ Week-2 lab project demonstrating Git with a local and remote repository.
 - `images/` - image assets
 - `pom.xml` - Maven build file
 # updated by push demo
+note
