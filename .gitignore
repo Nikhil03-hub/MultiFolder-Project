@@ -1,0 +1,12 @@
+# build output
+target/
+*.class
+
+# logs
+*.log
+
+# dependencies
+node_modules/
+
+# local environment
+.env
