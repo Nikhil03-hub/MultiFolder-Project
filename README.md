@@ -13,3 +13,4 @@ Week-2 lab project demonstrating Git with a local and remote repository.
 # updated by push demo
 note
 x
+push demo
